@@ -25,6 +25,13 @@ export default defineContentConfig({
         updatedAt: z.string().optional(),
       }),
     }),
+    superApp: defineCollection({
+      type: "page",
+      source: "super/**/*.md",
+      schema: z.object({
+        updatedAt: z.string().optional(),
+      }),
+    }),
     home: defineCollection({
       type: "data",
       source: "home.yml",

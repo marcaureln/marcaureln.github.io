@@ -11,7 +11,7 @@ export default defineNuxtConfig({
   css: ["~/assets/css/main.css"],
   vite: { plugins: [tailwindcss()] },
   site: { url: site.url, name: site.title },
-  sitemap: { zeroRuntime: true, exclude: ["/homelab/**"] },
+  sitemap: { zeroRuntime: true, exclude: ["/homelab/**", "/super/**"] },
   icon: {
     mode: "svg",
     serverBundle: { collections: ["lucide"] },
@@ -53,7 +53,7 @@ export default defineNuxtConfig({
   },
 
   // Nothing on the site links to these, so the prerender crawler cannot find them.
-  nitro: { prerender: { routes: ["/homelab", "/homelab/privacy", "/homelab/terms", "/homelab/oauth/callback"] } },
+  nitro: { prerender: { routes: ["/homelab", "/homelab/privacy", "/homelab/terms", "/homelab/oauth/callback", "/super/privacy"] } },
 
   features: { inlineStyles: true },
   routeRules: {
