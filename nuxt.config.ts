@@ -53,7 +53,14 @@ export default defineNuxtConfig({
   },
 
   // Nothing on the site links to these, so the prerender crawler cannot find them.
-  nitro: { prerender: { routes: ["/homelab", "/homelab/privacy", "/homelab/terms", "/homelab/oauth/callback", "/super/privacy"] } },
+  nitro: {
+    prerender: {
+      routes: ["/homelab", "/homelab/privacy", "/homelab/terms", "/homelab/oauth/callback", "/super/privacy"],
+      // Write posts.html, not posts/index.html: Cloudflare Pages then serves
+      // URLs without a trailing slash and redirects the slashed form to them.
+      autoSubfolderIndex: false,
+    },
+  },
 
   features: { inlineStyles: true },
   routeRules: {

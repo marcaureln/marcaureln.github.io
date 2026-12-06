@@ -11,11 +11,15 @@ socials:
 
 projects:
   - name: Via
-    description: Turn any Google Doc into a stable public PDF link.
+    description: Turn any Google Doc into a shareable PDF link.
     href: https://getvia.io/
     mark: via
+  - name: Super
+    description: Google Messages sucks, so I built my own SMS app.
+    href: /posts/building-super
+    mark: super
   - name: Flow
-    description: Budget app that automatically tracks your Mobile Money expenses.
+    description: Budget app that tracks your expenses automatically (even Mobile Money).
     href: https://tryflow.me/
 
 work:

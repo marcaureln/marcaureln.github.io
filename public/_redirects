@@ -1,1 +1,5 @@
 /autopilot/install.sh https://raw.githubusercontent.com/marcaureln/autopilot/main/install.sh 302
+/super /posts/building-super 302
+/super/ /posts/building-super 302
+/super/download https://play.google.com/store/apps/details?id=com.marcaureln.super 302
+/super/download/ https://play.google.com/store/apps/details?id=com.marcaureln.super 302
