@@ -39,12 +39,16 @@ const posts = computed(() => data.value?.posts ?? []);
           <NuxtLink
             v-if="project.href"
             :to="project.href"
-            target="_blank"
-            class="inline-flex items-center gap-1.5"
+            :target="project.href.startsWith('http') ? '_blank' : undefined"
+            class="group inline-flex items-center gap-1.5"
             :class="{ 'via-link': project.mark === 'via' }"
           >
             <span class="link-sweep">{{ project.name }}</span>
             <ViaMark v-if="project.mark === 'via'" class="size-3.5" />
+            <SuperMark
+              v-else-if="project.mark === 'super'"
+              class="h-3.5 w-auto text-muted transition-colors duration-150 group-hover:text-fg"
+            />
           </NuxtLink>
           <span v-else class="link-sweep">{{ project.name }}</span>
           <span class="ml-4 text-muted">{{ project.description }}</span>

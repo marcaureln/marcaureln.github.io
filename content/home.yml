@@ -14,6 +14,10 @@ projects:
     description: Turn any Google Doc into a stable public PDF link.
     href: https://getvia.io/
     mark: via
+  - name: Super
+    description: Google Messages sucks, so I built my own SMS app.
+    href: /posts/building-super
+    mark: super
   - name: Flow
     description: Budget app that automatically tracks your Mobile Money expenses.
     href: https://tryflow.me/
