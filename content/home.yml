@@ -10,7 +10,7 @@ socials:
     href: mailto:pa@marcaureln.com
 
 projects:
-  - name: Via
+  - name: via
     description: Turn any Google Doc into a shareable PDF link.
     href: https://getvia.io/
     mark: via
