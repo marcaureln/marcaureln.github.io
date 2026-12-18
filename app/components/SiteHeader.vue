@@ -5,7 +5,7 @@
       <NuxtLink
         to="https://getvia.io/d/l628zacw"
         target="_blank"
-        title="CV in French, served by Via"
+        title="CV in French, served by via"
         class="hover:text-fg"
       >
         cv (fr)
